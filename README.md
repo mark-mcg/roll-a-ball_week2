@@ -27,5 +27,5 @@ git clone https://github.com/mark-mcg/roll-a-ball_week2.git
 
 3. Run the Scene
 
-- Open MainScene from Assets/Scenes/.
+- Open MiniGame from Assets/Scenes/.
 - Press the play button to test the game so far.
