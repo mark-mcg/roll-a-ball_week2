@@ -2,7 +2,7 @@
 
 This is a simple Unity project designed to provide a clean starting point to continue developing Roll-A-Ball in the Week 2 lab. This project is complete up to and including the "Creating Walls" step.
 
-**Unity Version:** 2022.3 LTS
+**Unity Version:** 6.3 LTS
 
 **Platform Target:** Windows, MacOS & Linux
 
@@ -15,7 +15,7 @@ To get this project up and running:
 1. Clone the Repository
 
 ```css
-git clone https://github.com/drew-edgar/roll-a-ball_week2.git
+git clone https://github.com/mark-mcg/roll-a-ball_week2.git
 ```
 2. Open in Unity
 
@@ -27,5 +27,5 @@ git clone https://github.com/drew-edgar/roll-a-ball_week2.git
 
 3. Run the Scene
 
-- Open MainScene from Assets/Scenes/.
+- Open MiniGame from Assets/Scenes/.
 - Press the play button to test the game so far.
